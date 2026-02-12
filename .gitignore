@@ -4,4 +4,4 @@ __pycache__/
 *.pyo
 *.pyd
 .venv/
-venv/
+venv/printf "protocol=https\nhost=github.com\n" | git credential reject
