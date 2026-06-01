@@ -9,7 +9,7 @@ try:
     )
 
     if response['status'] == "success":
-        print(print("Latest Positive-Sentiment Crypto News – Bitcoin & Ethereum\n"))
+        print("Latest Positive-Sentiment Crypto News – Bitcoin & Ethereum\n")
         for article in response['results']:
             print(f"• {article['title']}")
             print(f"  {article['source_name']} | {article['pubDate'][:10]}")
